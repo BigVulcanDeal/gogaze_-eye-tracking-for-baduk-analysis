@@ -1,0 +1,7 @@
+{
+  "name": "GoGaze: Eye-Tracking for Baduk Analysis",
+  "description": "A research-oriented application that combines WebGazer eye tracking with a Go board interface to analyze player fixations and saccades during game analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
